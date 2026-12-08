@@ -1,7 +1,7 @@
 /* ---------- Config: fill in from Supabase → Project Settings → API ---------- */
 const CONFIG = {
   SUPABASE_URL: "https://rvvozawtjpdwoocvxwto.supabase.co",
-  SUPABASE_ANON_KEY: "sb_publishable_7RJ8bAx48WXashdPyp-r2A_aEvLLSbi",
+  SUPABASE_ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ2dm96YXd0anBkd29vY3Z4d3RvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYyODMyNzIsImV4cCI6MjExMTg1OTI3Mn0.lOjyJFQqn35X2Ml4xWWjUi3G9rzT8bzbGxzWs0_9aU8",
   TABLE: "iet_nominations"
 };
 const DOMAIN = "@mitwpu.edu.in";
