@@ -67,24 +67,25 @@
         <p class="err" data-err="year"></p>
       </div>
       <div>
-        <label for="branch">Branch</label>
-        <input type="text" id="branch" data-key="branch" list="branches" autocomplete="off">
-        <datalist id="branches">
-          <option value="Computer Science & Engineering">
-          <option value="CSE (Artificial Intelligence & Data Science)">
-          <option value="CSE (Cyber Security & Forensics)">
-          <option value="Electronics & Communication Engineering">
-          <option value="Electronics (Semiconductor & VLSI)">
-          <option value="Electrical & Computer Engineering">
-          <option value="Mechanical Engineering">
-          <option value="Mechanical Engineering (Robotics & Automation)">
-          <option value="Civil Engineering">
-          <option value="Civil Engineering (Smart Infrastructure & Construction">
-          <option value="Chemical Engineering"><option value="Petrochemical Engineering">
-          <option value="Biotechnology"><option value="Other">
-        </datalist>
-        <p class="err" data-err="branch"></p>
-      </div>
+  <label for="branch">Branch</label>
+  <select id="branch" data-key="branch">
+    <option value=""></option>
+    <option>Computer Science & Engineering</option>
+    <option>CSE (Artificial Intelligence & Data Science)</option>
+    <option>CSE (Cyber Security & Forensics)</option>
+    <option>Electronics & Communication Engineering</option>
+    <option>Electronics (Semiconductor & VLSI)</option>
+    <option>Electrical & Computer Engineering</option>
+    <option>Mechanical Engineering</option>
+    <option>Mechanical Engineering (Robotics & Automation)</option>
+    <option>Civil Engineering</option>
+    <option>Civil Engineering (Smart Infrastructure & Construction)</option>
+    <option>Chemical Engineering</option>
+    <option>Petrochemical Engineering</option>
+    <option>Biotechnology</option>
+  </select>
+  <p class="err" data-err="branch"></p>
+</div>
       <div>
         <label for="whatsapp">WhatsApp number</label>
         <div class="phone"><span aria-hidden="true">+91</span>
