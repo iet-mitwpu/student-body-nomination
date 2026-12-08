@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Body Nomination · IET MIT-WPU</title>
+<link rel="stylesheet" href="css/font.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div class="logo"><img src="iet-logo.png" alt="IET" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'IET'}))"></div>
+    <div>
+      <h1>Student Body Nomination</h1>
+      <p>IET on Campus @ MIT World Peace University</p>
+    </div>
+    <div class="logo"><img src="mitwpu-logo.png" alt="MIT"></div>
+  </div>
+</header>
+
+<main>
+<div class="card" id="card">
+<form id="form" novalidate autocomplete="on">
+
+  <ol class="progress" id="progress" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
+  <p class="where" id="where" aria-live="polite"></p>
+
+  <!-- Step 1 -->
+  <section data-step="0">
+    <h2 tabindex="-1">Your details</h2>
+    <div class="grid two">
+      <div class="span2">
+        <label for="name">Full name</label>
+        <input type="text" id="name" data-key="name" autocomplete="name">
+        <p class="err" data-err="name"></p>
+      </div>
+      <div class="span2">
+        <label for="email">College email</label>
+        <input type="email" id="email" data-key="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false">
+        <p class="err" data-err="email"></p>
+      </div>
+      <div>
+        <label for="prn">PRN</label>
+        <input type="text" id="prn" data-key="prn" data-digits="1" inputmode="numeric" maxlength="10" autocomplete="off">
+        <p class="err" data-err="prn"></p>
+      </div>
+      <div>
+        <label for="memberid">IET Member ID</label>
+        <input type="text" id="memberid" data-key="memberid" maxlength="30" autocomplete="off" autocapitalize="characters">
+        <p class="err" data-err="memberid"></p>
+      </div>
+      <div>
+        <label for="year">Year</label>
+        <select id="year" data-key="year">
+          <option value=""></option>
+          <option>First year</option><option>Second year</option><option>Third year</option><option>Fourth year</option>
+        </select>
+        <p class="err" data-err="year"></p>
+      </div>
+      <div>
+        <label for="branch">Branch</label>
+        <input type="text" id="branch" data-key="branch" list="branches" autocomplete="off">
+        <datalist id="branches">
+          <option value="Computer Engineering"><option value="Computer Science & Engineering">
+          <option value="CSE (Artificial Intelligence & Machine Learning)"><option value="CSE (Data Science)">
+          <option value="Information Technology"><option value="Electronics & Communication Engineering">
+          <option value="Electronics & Telecommunication Engineering"><option value="Electrical Engineering">
+          <option value="Mechanical Engineering"><option value="Mechatronics Engineering">
+          <option value="Robotics & Automation"><option value="Civil Engineering">
+          <option value="Chemical Engineering"><option value="Petrochemical Engineering">
+          <option value="Biotechnology"><option value="Other">
+        </datalist>
+        <p class="err" data-err="branch"></p>
+      </div>
+      <div>
+        <label for="whatsapp">WhatsApp number</label>
+        <div class="phone"><span aria-hidden="true">+91</span>
+          <input type="tel" id="whatsapp" data-key="whatsapp" data-digits="1" inputmode="numeric" maxlength="10" autocomplete="tel-national" aria-label="WhatsApp number, 10 digits after +91"></div>
+        <p class="err" data-err="whatsapp"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 2 -->
+  <section data-step="1" hidden>
+    <h2 tabindex="-1">Positions</h2>
+    <h3 class="sub">Select upto 3 positions (minimum one):</h3>
+    <div class="pos" id="pos"></div>
+    <p class="limit" id="limit" role="status"></p>
+    <p class="err" id="pref-err" role="alert"></p>
+    <h3 class="sub">Order of preference</h3>
+    <ol class="tray" id="tray" aria-label="Your preferences in order"></ol>
+  </section>
+
+  <!-- Step 3 -->
+  <section data-step="2" hidden>
+    <h2 tabindex="-1">Your answers</h2>
+    <div class="mode" id="mode" role="group" aria-label="Answer style" hidden>
+      <button type="button" data-mode="separate" aria-pressed="true">Separate answers</button>
+      <button type="button" data-mode="combined" aria-pressed="false">Combined answer</button>
+    </div>
+    <div id="pitch"></div>
+  </section>
+
+  <!-- Step 4 -->
+  <section data-step="3" hidden>
+    <h2 tabindex="-1">Review</h2>
+    <div class="grid two">
+      <div>
+        <label for="linkedin">LinkedIn</label>
+        <input type="url" id="linkedin" data-key="linkedin" inputmode="url" autocapitalize="none">
+        <p class="err" data-err="linkedin"></p>
+      </div>
+      <div>
+        <label for="github">GitHub</label>
+        <input type="url" id="github" data-key="github" inputmode="url" autocapitalize="none">
+        <p class="err" data-err="github"></p>
+      </div>
+    </div>
+    <div id="review" style="margin-top:24px"></div>
+    <div class="check">
+      <input type="checkbox" id="confirm" data-key="confirm">
+      <label for="confirm">I confirm these details are correct.</label>
+    </div>
+    <p class="err" data-err="confirm"></p>
+    <p class="banner" id="submit-err" role="alert" hidden></p>
+  </section>
+
+  <div class="nav">
+    <button type="button" class="btn ghost" id="back" hidden>Back</button>
+    <span class="grow"></span>
+    <button type="button" class="btn primary" id="next">Continue</button>
+    <button type="submit" class="btn primary" id="submit" hidden>Submit</button>
+  </div>
+</form>
+</div>
+</main>
+
+<noscript><p style="text-align:center">This form needs JavaScript to work.</p></noscript>
+<script src="js/app.js"></script>
+</body>
+</html>
