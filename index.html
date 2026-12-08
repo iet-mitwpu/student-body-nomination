@@ -6,18 +6,26 @@
 <title>Student Body Nomination · IET MIT-WPU</title>
 <link rel="stylesheet" href="css/font.css">
 <link rel="stylesheet" href="css/style.css">
+<style>
+  .top-in { flex-direction: column; align-items: stretch; gap: 22px; }
+  .brand-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .title-block { padding-top: 4px; }
+  .title-block h1 { margin-bottom: 4px; }
+</style>
 </head>
 <body>
 
 <header class="top">
   <div class="top-in">
-    <div class="logo"><img src="iet-logo.png" alt="IET" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'IET'}))"></div>
-    <div class="logo"><img src="mitwpu-logo.png" alt="MIT"></div>
-  </div>
-  <div>
-      <h1>Student Body Nomination</h1>
-      <p>IET on Campus @ MIT World Peace University</p>
+    <div class="brand-row">
+      <div class="logo"><img src="iet-logo.png" alt="IET" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'IET'}))"></div>
+      <div class="logo"><img src="mitwpu-logo.png" alt="MIT World Peace University" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'MIT-WPU'}))"></div>
     </div>
+    <div class="title-block">
+      <h1>Student Body Nomination</h1>
+      <p>IET, MIT World Peace University</p>
+    </div>
+  </div>
 </header>
 
 <main>
@@ -86,7 +94,6 @@
   <!-- Step 2 -->
   <section data-step="1" hidden>
     <h2 tabindex="-1">Positions</h2>
-    <h3 class="sub">Select upto 3 positions (minimum one):</h3>
     <div class="pos" id="pos"></div>
     <p class="limit" id="limit" role="status"></p>
     <p class="err" id="pref-err" role="alert"></p>
